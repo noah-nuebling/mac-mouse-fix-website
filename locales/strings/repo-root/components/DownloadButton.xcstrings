@@ -29,6 +29,12 @@
             "value" : "Télécharger"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Letöltés"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",

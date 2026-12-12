@@ -29,6 +29,12 @@
             "value" : "Parmi toutes les applications qui tentent de résoudre ce problème, celle-ci est sans aucun doute la meilleure !"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Az összes alkalmazás közül, amely megpróbálja megoldani ezt a problémát, kétségtelenül ez a legjobb!"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -111,6 +117,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mac Mouse Fix est littéralement tout ce que vous pouvez souhaiter pour votre expérience d'utilisation d'une souris avec OSX."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Mac Mouse Fix mindent kínál, amire csak szükséged lehet az egér kényelmes használatához macOS-en."
           }
         },
         "it" : {
@@ -197,6 +209,12 @@
             "value" : "Fonctionne à merveille et est facile à configurer !"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tökéletesen működik, és a beállítása is gyerekjáték!"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -279,6 +297,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "C'est le meilleur logiciel pour souris sur Mac."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A legjobb egérkezelő alkalmazás Macre!"
           }
         },
         "it" : {
@@ -365,6 +389,12 @@
             "value" : "Merci pour cette application géniale, Mac Mouse Fix. C'est exactement ce dont j'avais besoin, sans abonnement ni fonctionnalités superflues. Merci beaucoup !"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Köszönöm ezt a nagyszerű alkalmazást! Pontosan erre volt szükségem: nincs előfizetés, nincsenek felesleges funkciók, csak ami igazán fontos. Nagyon köszönöm!"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -447,6 +477,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mac Mouse Fix est magique. Je suis absolument impressionné par sa conception et sa convivialité."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Mac Mouse Fix egyszerűen fantasztikus! Lenyűgöz, hogy mennyire átgondolt a kialakítása, és milyen könnyű használni."
           }
         },
         "it" : {
@@ -533,6 +569,12 @@
             "value" : "Je ne peux pas imaginer utiliser mon Mac au bureau sans ce logiciel. Il améliore vraiment ma productivité, surtout avec ma souris verticale Evoluent qui n'a pas de pilote pour Mac comme pour Windows."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "El sem tudom képzelni, hogy enélkül a program nélkül használjam a munkahelyi Macemet. Az Evoluent függőleges egeremmel párosítva hatalmas segítség a hatékony munkavégzésben, hiszen ehhez az egérhez Macen nincs olyan illesztőprogram, mint Windows alatt."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -615,6 +657,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Probablement la meilleure application sur mon Mac."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Talán a legjobb alkalmazás a Macemen."
           }
         },
         "it" : {
@@ -701,6 +749,12 @@
             "value" : "Aucun autre utilitaire similaire ne peut rivaliser."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Egyetlen hasonló alkalmazás sem ér a nyomába."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -783,6 +837,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Une application indispensable pour tout utilisateur Mac équipé d'une souris."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nélkülözhetetlen alkalmazás minden Mac-felhasználónak, aki egeret használ."
           }
         },
         "it" : {
@@ -869,6 +929,12 @@
             "value" : "Cela a presque doublé ma productivité."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Szinte megduplázta a hatékonyságomat."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -951,6 +1017,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "J'adore cette application, c'est un incontournable !"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Imádom ezt az alkalmazást, egyszerűen nélkülözhetetlen!"
           }
         },
         "it" : {
@@ -1037,6 +1109,12 @@
             "value" : "Votre application est incroyable et absolument indispensable à mon flux de travail."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ez az alkalmazás fantasztikus, és elengedhetetlen része a mindennapi munkámnak."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1119,6 +1197,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mac Mouse Fix est le meilleur de sa catégorie !"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Mac Mouse Fix kategóriájában a legjobb!"
           }
         },
         "it" : {
@@ -1205,6 +1289,12 @@
             "value" : "Le défilement vertical est tout simplement génial."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A függőleges görgetés egyszerűen fantasztikus!"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1287,6 +1377,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Cliquer et faire glisser pour passer d'un écran à l'autre semble tellement naturel."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A kattintással és húzással történő képernyőváltás annyira természetes és gördülékeny, mintha a macOS beépített funkciója lenne."
           }
         },
         "it" : {
@@ -1373,6 +1469,12 @@
             "value" : "Cela fait un moment que je souhaite me débarrasser de ma Magic Mouse, et grâce à votre application, je peux enfin le faire !"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Már régóta szerettem volna lecserélni a Magic Mouse-omat, és a te alkalmazásodnak köszönhetően végre megtehetem!"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1455,6 +1557,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Je recommande Mac Mouse Fix, honnêtement, c'est l'application la moins chère, la plus simple et la mieux codée que j'ai vue jusqu'à présent."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Őszintén ajánlom a Mac Mouse Fixet! Az egyik legolcsóbb, legegyszerűbb és legjobban megírt alkalmazás, amivel valaha találkoztam."
           }
         },
         "it" : {
@@ -1541,6 +1649,12 @@
             "value" : "Merci, ça m'a évité d'acheter une souris Apple."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Köszönöm, megmentettél attól, hogy Apple egeret kelljen vásárolnom!"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1623,6 +1737,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "L'interface utilisateur de la version 2 est fantastique et très intuitive."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A 2-es verzió kezelőfelülete fantasztikus és rendkívül könnyen átlátható."
           }
         },
         "it" : {
@@ -1709,6 +1829,12 @@
             "value" : "Je l'ai passée sans et tout mon travail a été interrompu. Merci pour cette application géniale."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Egy hetet töltöttem nélküle, és teljesen felborult a megszokott munkamenetem. Köszönöm ezt a zseniális alkalmazást!"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1791,6 +1917,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "J'apprécie vraiment la simplicité que cela apporte."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nagyon tetszik, hogy mennyire egyszerűvé teszi az egér használatát."
           }
         },
         "it" : {
@@ -1877,6 +2009,12 @@
             "value" : "Après être passé à une souris, j'ai essayé des logiciels tels que SteerMouse, qui m'avait été recommandé à plusieurs reprises et qui est même payant, et j'ai finalement trouvé que ce logiciel répondait parfaitement à mes besoins, que toutes ses fonctionnalités étaient très utiles et que ses performances étaient excellentes !"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Miután egérre váltottam, többek között a sokak által ajánlott, fizetős SteerMouse programot is kipróbáltam. Végül azonban rátaláltam erre az alkalmazásra, amely tökéletesen megfelel az igényeimnek. Minden funkciója hasznos, és a teljesítménye is kiváló!"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1959,6 +2097,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Super application, elle mérite vraiment d'être largement partagée avec d'autres 😁"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fantasztikus alkalmazás, mindenképpen megérdemli, hogy minél többen megismerjék! 😁"
           }
         },
         "it" : {
@@ -2045,6 +2189,12 @@
             "value" : "Cette application rend votre souris bon marché plus performante que les gestes du pavé tactile."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ezzel az alkalmazással az olcsó egerek is többre képesek, mint a trackpad kézmozdulatai."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2127,6 +2277,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Il s'agit du meilleur logiciel jamais créé dans l'histoire d'Apple."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ez az Apple történetének valaha készült legjobb szoftvere."
           }
         },
         "it" : {
@@ -2213,6 +2369,12 @@
             "value" : "C'est un excellent logiciel qui a résolu tous mes problèmes de souris."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nagyszerű alkalmazás, amely minden, egérrel kapcsolatos problémámat megoldotta."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2295,6 +2457,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ce logiciel est génial !"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ez az alkalmazás egyszerűen fantasztikus!"
           }
         },
         "it" : {
@@ -2381,6 +2549,12 @@
             "value" : "Merci, l'application est vraiment géniale."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Köszönöm, nagyon klassz ez az alkalmazás!"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2463,6 +2637,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "SUPER BELLE APPLICATION"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "EGYSZERŰEN FANTASZTIKUS ALKALMAZÁS!"
           }
         },
         "it" : {
@@ -2549,6 +2729,12 @@
             "value" : "Il fonctionne parfaitement avec ma souris."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tökéletesen működik az egeremmel."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2631,6 +2817,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Votre outil est littéralement le seul moyen qui me permette d'utiliser macOS (en particulier avec une souris) sans paniquer !"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A te alkalmazásod az egyetlen, amivel igazán kényelmesen tudom használni a macOS-t, különösen egérrel. Nélküle már biztosan az őrületbe kergetne!"
           }
         },
         "it" : {
@@ -2717,6 +2909,12 @@
             "value" : "Magnifique logiciel libre. Merci pour votre contribution à la cause open source."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gyönyörűen kidolgozott, szabad szoftver. Köszönöm, hogy ezzel az alkalmazással is hozzájárulsz a nyílt forráskódú közösség munkájához!"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2799,6 +2997,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Merci pour cette information, je ne comprends pas pourquoi Apple n'a pas fait cela par défaut, car il est très intuitif d'effectuer des gestes avec le clic central."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Köszönöm ezt az alkalmazást! Nem értem, miért nem alapértelmezett funkció ez az Apple rendszereiben. A középső egérgombbal végzett kézmozdulatok ugyanis rendkívül kézenfekvőek és intuitívak."
           }
         },
         "it" : {
@@ -2885,6 +3089,12 @@
             "value" : "Je cherchais depuis longtemps une application similaire, et j'ai enfin trouvé celle-ci, bravo 👍."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hosszú keresgélés után végre rátaláltam egy ilyen alkalmazásra. Nagyon jó! 👍"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2967,6 +3177,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Vous avez rendu ma souris superlégère meilleure qu'une MX Master."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Superlight egeremet még az MX Masternél is jobbá tetted!"
           }
         },
         "it" : {
@@ -3053,6 +3269,12 @@
             "value" : "Produit incroyable ! Je l'adore ! Ma boule de commande Logitech est désormais comme une extension de moi-même."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fantasztikus alkalmazás, egyszerűen imádom! A Logitech Trackball egeremet most már úgy használom, mintha a kezem meghosszabbítása lenne."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3134,6 +3356,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Voir moins"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mutass kevesebbet"
           }
         },
         "it" : {
@@ -3220,6 +3448,12 @@
             "value" : "Voir plus"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mutass többet"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3302,6 +3536,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "**{name}** dans un message de don Gumroad"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** egy Gumroadon küldött támogatói üzenetben"
           }
         },
         "it" : {
@@ -3387,6 +3627,12 @@
             "value" : "**{name}** dans un email"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** emailen"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3468,6 +3714,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "**{name}** sur GitHub"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** GitHub-on"
           }
         },
         "it" : {
@@ -3553,6 +3805,12 @@
             "value" : "**{name}** dans un article LifeHacker"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** LifeHacker cikkben"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3634,6 +3892,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "**{name}** dans un message de PayPal donation"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** Paypalon küldött támogatói üzenetben"
           }
         },
         "it" : {
@@ -3719,6 +3983,12 @@
             "value" : "**{name}** sur Reddit"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** Redditen"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3800,6 +4070,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "**{name}** sur Stack Exchange"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** Stack Exchange-ben"
           }
         },
         "it" : {
@@ -3885,6 +4161,12 @@
             "value" : "**{name}** dans un commentaire YouTube"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** YouTube hozzászólásban"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3966,6 +4248,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "**Merci** à tous ceux qui ont partagé leur appréciation et leurs commentaires au fil des ans ! Lire vos gentils messages est toujours motivant **:)**"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Köszönöm** mindenkinek, aki az évek során megosztotta velem az elismerését és a visszajelzéseit! Mindig rengeteg motivációt adnak a kedves üzeneteitek. **:)**"
           }
         },
         "it" : {
@@ -4052,6 +4340,12 @@
             "value" : "Traduit depuis l’Anglais"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angolról fordítva"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4134,6 +4428,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Traduit depuis le Chinois"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kínairól fordítva"
           }
         },
         "it" : {

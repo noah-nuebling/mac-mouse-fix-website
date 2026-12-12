@@ -28,6 +28,12 @@
             "value" : "Créé par **Noah Nuebling**"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Készítette **Noah Nuebling**"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -109,6 +115,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Merci pour vos téléchargements {dwn} !"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Köszönöm a {dwn} letöltést!"
           }
         },
         "it" : {

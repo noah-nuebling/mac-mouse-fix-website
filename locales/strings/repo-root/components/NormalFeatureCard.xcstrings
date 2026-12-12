@@ -29,6 +29,12 @@
             "value" : "Découvrez-le en action"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nézd meg működés közben"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -110,6 +116,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fermer la vidéo"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Videó bezárása"
           }
         },
         "it" : {

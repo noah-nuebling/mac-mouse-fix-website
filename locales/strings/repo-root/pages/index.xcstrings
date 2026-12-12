@@ -29,6 +29,12 @@
             "value" : "Les Macs sont Meilleurs Avec un {dev}."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Mac úgy jó,\nha van {dev}.\n"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -112,6 +118,12 @@
             "value" : "**Pavé tactile**"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trackpad"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -193,6 +205,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "**Souris**"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Egér"
           }
         },
         "it" : {
@@ -279,6 +297,12 @@
             "value" : "C'est vrai ! Mac Mouse Fix apporte toutes les fonctionnalités d'un trackpad Apple, et bien plus encore, à votre souris tierce **précise** et **ergonomique**. Et toutes les interactions sont aussi **fluides** et **naturelles** que sur un trackpad."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pontosan! A Mac Mouse Fix az Apple trackpad összes funkcióját – sőt, még annál is többet – elhozza a **precíz** és **ergonomikus** külső egerekre. Ráadásul minden művelet ugyanolyan **gördülékeny** és **természetes**, mint a trackpad használatakor."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -348,6 +372,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "**Gestos de Trackpad** que Mac Mouse Fix lleva a tu ratón"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Trackpadről ismert kézmozdulatok**, mostantól az egereden is"
           }
         },
         "it" : {
@@ -421,6 +451,12 @@
             "value" : "Nota: Mac Mouse Fix puede llevar estas funciones de Trackpad a tu ratón de terceros, como se describe aquí, solo si tu ratón tiene al menos 5 botones. Estos 5 botones suelen ser clic izquierdo, clic derecho, clic de la rueda del ratón y 2 botones laterales. Si tu ratón tiene menos de 5 botones, Mac Mouse Fix aun así proporciona una rica funcionalidad y una gran experiencia, pero algunas funciones serán menos fáciles de acceder en comparación con un ratón de 5 botones. En ciertos ratones diseñados para ser utilizados con software de controlador propietario como Logitech Options, Mac Mouse Fix no puede reconocer todos los botones en este momento. Mac Mouse Fix actualmente no es compatible con el Apple Magic Mouse."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Megjegyzés:** A Mac Mouse Fix az itt bemutatott trackpadfunkciókat akkor tudja elérhetővé tenni a külső egereden, ha az legalább 5 gombbal rendelkezik. Ez általában a bal és jobb egérgombot, a görgő lenyomását, valamint a két oldalsó gombot jelenti. Ha az egered kevesebb mint 5 gombbal rendelkezik, a Mac Mouse Fix akkor is számos hasznos funkciót és kényelmes használatot biztosít, de bizonyos lehetőségek nehezebben lesznek elérhetők, mint egy 5 gombos egér esetében. Egyes, saját illesztőprogrammal működő egereknél – például a Logitech Options szoftverhez tervezett modelleknél – előfordulhat, hogy a Mac Mouse Fix jelenleg nem ismeri fel az összes gombot. Az Apple Magic Mouse egyelőre nem támogatott."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -490,6 +526,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mira hacia arriba y mira rápido"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keresés és gyorsnézet"
           }
         },
         "it" : {
@@ -570,6 +612,12 @@
             "value" : "**Haz clic en el botón 4** de tu ratón para buscar una palabra en el diccionario, previsualizar sitios web en Safari o archivos en el Finder, y más.\n\nFunciona exactamente igual que tocar con 3 dedos o hacer clic forzado en un Apple Trackpad."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Nyomd meg az egér 4-es gombját**, ha szeretnél egy szót megnézni a szótárban, előnézetet megnyitni egy weboldalról a Safariban vagy egy fájlról a Finderben, és még sok minden mást.\n\nPontosan úgy működik, mint az Apple trackpaden a háromujjas koppintás vagy az erőteljes kattintás."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -639,6 +687,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mission Control"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ablakok áttekintése"
           }
         },
         "it" : {
@@ -718,6 +772,12 @@
             "value" : "Mantén pulsado el **botón 4** de tu ratón, luego **arrastra** el ratón **hacia arriba** para ver un resumen de tus ventanas, aplicaciones y escritorios abiertos.\n\nFunciona exactamente igual que deslizar hacia arriba con cuatro dedos en un Apple Trackpad."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tartsd lenyomva az egér **4-es gombját**, majd **húzd felfelé** az egeret, hogy áttekintsd a megnyitott ablakokat, alkalmazásokat és íróasztalokat.\n\nPontosan úgy működik, mint az Apple trackpaden a négyujjas felfelé húzás."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -787,6 +847,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Moverse entre escritorios"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Váltás az íróasztalok között"
           }
         },
         "it" : {
@@ -866,6 +932,12 @@
             "value" : "Mantén pulsado el **botón 4** de tu ratón, luego **arrastra** el ratón **hacia la izquierda** o **hacia la derecha** para moverte a otro escritorio o aplicación a pantalla completa.\n\nFunciona exactamente igual que deslizar hacia la izquierda o hacia la derecha con cuatro dedos en un Apple Trackpad."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tartsd lenyomva az egér **4-es gombját**, majd **húzd balra vagy jobbra** az egeret, hogy átválts egy másik íróasztalra vagy teljes képernyős alkalmazásra.\n\nPontosan úgy működik, mint az Apple trackpaden a négyujjas balra vagy jobbra húzás."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -935,6 +1007,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "App Exposé"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alkalmazásablakok áttekintése"
           }
         },
         "it" : {
@@ -1014,6 +1092,12 @@
             "value" : "Mantén pulsado el **botón 4** de tu ratón, luego **arrastra** el ratón **hacia abajo** para ver todas las ventanas de la aplicación que estás utilizando.\n\nFunciona exactamente igual que deslizar hacia abajo con cuatro dedos en un Apple Trackpad."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tartsd lenyomva az egér **4-es gombját**, majd **húzd lefelé** az egeret, hogy megjelenítsd az éppen használt alkalmazás összes ablakát.\n\nPontosan úgy működik, mint az Apple trackpaden a négyujjas lefelé húzás."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1083,6 +1167,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mostrar escritorio"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Asztal megjelenítése"
           }
         },
         "it" : {
@@ -1162,6 +1252,12 @@
             "value" : "Mantén pulsado el **botón 4** de tu ratón, luego **desplázate hacia arriba** para mostrar tu escritorio.\n\nFunciona exactamente igual que separar el pulgar y tres dedos en un Apple Trackpad."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tartsd lenyomva az egér **4-es gombját**, majd **görgess felfelé** az asztal megjelenítéséhez.\n\nPontosan úgy működik, mint amikor az Apple trackpaden a hüvelykujjadat és három ujjadat széttárod."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1231,6 +1327,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Launchpad"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alkalmazások"
           }
         },
         "it" : {
@@ -1310,6 +1412,12 @@
             "value" : "Mantén pulsado el **botón 4** de tu ratón, luego **desplázate hacia abajo** para mostrar el Launchpad.\n\nFunciona exactamente igual que juntar el pulgar y tres dedos en un Apple Trackpad."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tartsd lenyomva az egér **4-es gombját**, majd **görgess lefelé** a Launchpad megnyitásához.\n\nPontosan úgy működik, mint amikor az Apple trackpaden a hüvelykujjadat és három ujjadat összecsippented."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1379,6 +1487,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Acercar o alejar"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nagyítás és kicsinyítés"
           }
         },
         "it" : {
@@ -1458,6 +1572,12 @@
             "value" : "Mantén pulsado el **botón 5** de tu ratón, luego **desplázate hacia arriba** o **hacia abajo** para acercar o alejar en aplicaciones como Safari y Vista Previa.\n\nFunciona exactamente igual que pellizcar con dos dedos en un Apple Trackpad."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tartsd lenyomva az egér **5-ös gombját**, majd **görgess felfelé vagy lefelé** a nagyításhoz vagy kicsinyítéshez az olyan alkalmazásokban, mint a Safari vagy az Előnézet.\n\nPontosan úgy működik, mint amikor az Apple trackpaden két ujjaddal összecsípsz vagy széthúzod őket."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1527,6 +1647,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Volver y avanzar"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vissza és előre"
           }
         },
         "it" : {
@@ -1606,6 +1732,12 @@
             "value" : "Mantén pulsado el **botón 5** de tu ratón, luego **arrastra** el ratón **hacia la izquierda** o **hacia la derecha** para mostrar la página anterior o siguiente en aplicaciones como Safari.\n\nFunciona exactamente igual que deslizar hacia la izquierda o hacia la derecha con dos dedos en un Apple Trackpad."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tartsd lenyomva az egér **5-ös gombját**, majd **húzd balra vagy jobbra** az egeret az előző vagy következő oldal megjelenítéséhez az olyan alkalmazásokban, mint a Safari.\n\nPontosan úgy működik, mint az Apple trackpaden a kétujjas balra vagy jobbra húzás."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1675,6 +1807,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Eliminar correos rápidamente y más"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "E-mailek gyors törlése és még sok más"
           }
         },
         "it" : {
@@ -1754,6 +1892,12 @@
             "value" : "Mantén pulsado el **botón 5** de tu ratón, luego **arrastra** el ratón **hacia la izquierda** o **hacia la derecha** para eliminar mensajes en Mail, responder rápidamente a un iMessage, y más.\n\nCualquier gesto que puedas realizar dentro de una aplicación deslizando en un Apple Trackpad funciona igual de bien usando Mac Mouse Fix."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tartsd lenyomva az egér **5-ös gombját**, majd **húzd balra vagy jobbra** az egeret az e-mailek törléséhez, az iMessage-üzenetek gyors megválaszolásához és még sok minden máshoz.\n\nA Mac Mouse Fix segítségével ugyanúgy használhatod az alkalmazásokon belüli kézmozdulatokat, mint amikor az Apple trackpaden húzod végig az ujjaidat."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1823,6 +1967,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Desplazamiento preciso de 360°"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Precíz, 360°-os görgetés"
           }
         },
         "it" : {
@@ -1902,6 +2052,12 @@
             "value" : "Mantén pulsado el **botón 5** de tu ratón, luego **arrastra** el ratón en **cualquier dirección** para desplazarte con precisión con libertad de 360° y un efecto inercial intuitivo. Así puedes navegar por el lienzo con facilidad en aplicaciones profesionales como Excel o Affinity Photo.\n\nEs tan fácil y preciso como desplazarse en un Apple Trackpad."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tartsd lenyomva az egér **5-ös gombját**, majd **húzd az egeret bármilyen irányba**, hogy szabadon, 360°-ban és precízen görgethess, természetes tehetetlenségi hatással. Így könnyedén navigálhatsz a munkaterületen az olyan professzionális alkalmazásokban is, mint az Excel vagy az Affinity Photo.\n\nA görgetés ugyanolyan egyszerű és pontos, mint az Apple trackpaden."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1971,6 +2127,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Zoom inteligente"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intelligens nagyítás"
           }
         },
         "it" : {
@@ -2050,6 +2212,12 @@
             "value" : "**Haz clic en el botón 5** de tu ratón para acercar y alejar una página web o PDF.\n\nFunciona exactamente igual que hacer doble toque con dos dedos en un Apple Trackpad."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Kattints az egér 5-ös gombjával** egy weboldal vagy PDF nagyításához, majd az eredeti méret visszaállításához.\n\nPontosan úgy működik, mint amikor az Apple trackpaden két ujjaddal duplán koppintasz."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2120,6 +2288,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "{accent}.\nSuave como la seda."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "{accent}.\nPáratlanul gördülékenyen."
           }
         },
         "it" : {
@@ -2199,6 +2373,12 @@
             "value" : "Desplazamiento"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görgetés"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2276,6 +2456,12 @@
             "value" : "El desplazamiento con un ratón de terceros en macOS puede sentirse **entrecortado** y **difícil de controlar**. ¡Pues ya no más! Experimenta un algoritmo de desplazamiento **refinado** y **basado en el impulso** que hace que navegar por tu ordenador sea **sin esfuerzo** y **natural**."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A külső egérrel való görgetés macOS-en gyakran **akadozik** és **nehezen szabályozható**. Ennek most vége! Élvezd a **finomhangolt, lendületalapú görgetést**, amellyel a számítógéped használata **könnyedebbé** és **természetesebbé** válik."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2346,6 +2532,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Elige una **fluidez de desplazamiento** ..."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Válaszd ki a **görgetés simaságát**..."
           }
         },
         "it" : {
@@ -2425,6 +2617,12 @@
             "value" : "Fluidez: **Alta**"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Simaság: **Magas**"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2502,6 +2700,12 @@
             "value" : "Con la *Fluidez: Alta*, el desplazamiento se siente **increíblemente suave** - **igual que un Trackpad**. Detalles como el sutil rebote al final de una página crean una sensación dinámica y agradable. Aun así, el desplazamiento es súper sensible y fácil de controlar. Con esta opción, también puedes desplazarte grandes distancias con mucha facilidad."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A *Magas simaság* beállítással a görgetés **hihetetlenül gördülékeny**, szinte **pont olyan, mint egy trackpaden**. Az olyan apró részletek, mint az oldal végén jelentkező finom visszapattanás, még kellemesebbé és természetesebbé teszik a használatot. A görgetés ennek ellenére rendkívül gyorsan reagál és könnyen irányítható. Ezzel a beállítással nagy távolságokat is könnyedén görgethetsz."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2571,6 +2775,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fluidez: **Regular**"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Simaság: **Normál**"
           }
         },
         "it" : {
@@ -2650,6 +2860,12 @@
             "value" : "Con la *Fluidez: Regular* el desplazamiento es **altamente sensible** que **se siente como si estuvieras empujando la página directamente con el dedo**. Las animaciones cortas y basadas en el impulso proporcionan una sensación refinada.\n\nEsta opción se siente similar al desplazamiento en Chrome o en aplicaciones modernas de Windows."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Válaszd a *Normál* simaságot, ha **gyorsan reagáló görgetést** szeretnél, amely olyan érzést kelt, **mintha közvetlenül az ujjaddal tolnád az oldalt**. A rövid, lendületalapú animációk kellemesen finom görgetési élményt biztosítanak.\n\nEz a beállítás a Chrome-ban vagy a modern Windows-alkalmazásokban megszokott görgetéshez hasonló élményt nyújt."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2719,6 +2935,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fluidez: **Desactivado**"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Simaság: **Kikapcsolva**"
           }
         },
         "it" : {
@@ -2798,6 +3020,12 @@
             "value" : "Con la *Fluidez: Desactivada*, el desplazamiento funciona como lo hace normalmente en macOS - **sin ninguna animación** ni suavizado. Pero con una diferencia clave: **Un incremento de la rueda de desplazamiento desplazará un número fijo de *líneas***, en lugar de solo unos pocos píxeles, lo que hace que la navegación sea más consistente y cómoda.\n\nAsí es como también funciona el desplazamiento en la mayoría de las aplicaciones de Windows y Linux, así como en versiones anteriores de macOS."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A *Simaság kikapcsolva* beállítással a görgetés a macOS megszokott módján működik: **animáció és simítás nélkül**. Egy fontos különbséggel azonban: **a görgő egyetlen fokozata mindig meghatározott számú sort görget**, nem csupán néhány képpontnyit. Így a navigáció kiszámíthatóbbá és kényelmesebbé válik.\n\nHasonlóan működik a görgetés a legtöbb Windows- és Linux-alkalmazásban, valamint a macOS régebbi verzióiban is."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2867,6 +3095,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "... Y **Más**"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "... és még sok minden más!"
           }
         },
         "it" : {
@@ -2946,6 +3180,12 @@
             "value" : "Dirección de desplazamiento"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görgetési irány"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3023,6 +3263,12 @@
             "value" : "Mac Mouse Fix te permite **cambiar la dirección de desplazamiento** de tu ratón, independientemente de tu Trackpad o Magic Mouse."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Mac Mouse Fix segítségével **az egér görgetési irányát külön is beállíthatod**, függetlenül a trackpad vagy a Magic Mouse beállításaitól."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3092,6 +3338,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Modificadores de teclado"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Billentyűmódosítók"
           }
         },
         "it" : {
@@ -3171,6 +3423,12 @@
             "value" : "Mantén pulsado un modificador de teclado mientras te desplazas para **desplazarte con precisión**, **acercar o alejar**, y más."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Görgetés közben tarts lenyomva egy **módosítóbillentyűt**, így **precízebben görgethetsz**, **nagyíthatsz vagy kicsinyíthetsz**, és még sok másra is használhatod."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3240,6 +3498,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Simple pero potente"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Egyszerű, mégis sokoldalú"
           }
         },
         "it" : {
@@ -3319,6 +3583,12 @@
             "value" : "Puedes configurar el desplazamiento en Mac Mouse Fix de muchas maneras diferentes con solo unos pocos clics. **Todas las opciones que elijas se sentirán geniales sin complicaciones**. Cada mejora de desplazamiento proporcionada por Mac Mouse Fix también puede desactivarse, si prefieres cómo funcionan las cosas de forma nativa en macOS."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Mac Mouse Fix segítségével néhány kattintással, számtalan módon testre szabhatod a görgetést. **Bármelyik beállítást választod, azonnal élvezheted a gördülékeny használatot, mindenféle bonyolult finomhangolás nélkül.** Ha viszont jobban szereted a macOS eredeti működését, a Mac Mouse Fix minden görgetést továbbfejlesztő funkcióját külön is kikapcsolhatod."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3388,6 +3658,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Increíblemente {accent2}\n{accent} Intuitivo."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rendkívül {accent2}\n{accent} egyszerűen kezelhető."
           }
         },
         "it" : {
@@ -3467,6 +3743,12 @@
             "value" : "e"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "és"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3542,6 +3824,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Flexible"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rugalmas"
           }
         },
         "it" : {
@@ -3621,6 +3909,12 @@
             "value" : "Mac Mouse Fix te permite **hacer casi cualquier cosa** que se te ocurra, ¡directamente desde el ratón! Y sin embargo, es **notablemente fácil** de usar."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Mac Mouse Fix segítségével **szinte bármit megtehetsz**, ami csak eszedbe jut – közvetlenül az egeredről! Mindezt **meglepően egyszerűen** használhatod."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3690,6 +3984,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "**Añadir acciones** a tu ratón"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Adj új funkciókat az egeredhez!**"
           }
         },
         "it" : {
@@ -3764,6 +4064,12 @@
             "value" : "Para añadir una acción a tu ratón:\n\n1. **Mueve** el puntero del ratón dentro del campo '+'. (Se muestra abajo)\n2. **Haz clic** en el botón del ratón al que deseas asignar una acción.\n¡También puedes hacer Doble Clic, Clic y Arrastrar, y mucho más!\n3. **Elige** una acción, como Zoom inteligente.\n\n¡Y eso es todo!"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Művelet hozzárendelése az egérhez:\n\n1. **Vidd** az egérmutatót a „+” jellel ellátott mező fölé (lásd az alábbi ábrán).\n2. **Kattints** azzal az egérgombbal, amelyhez műveletet szeretnél rendelni.\nDupla kattintást, kattintást és húzást, valamint számos más műveletet is beállíthatsz!\n3. **Válaszd ki** a kívánt műveletet, például az intelligens nagyítást.\n\nÉs már kész is!"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3833,6 +4139,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ver cómo configurarlo"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nézd meg, hogyan állíthatod be!"
           }
         },
         "it" : {
@@ -3912,6 +4224,12 @@
             "value" : "Usar **atajos de teclado** desde tu ratón"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Használd a **billentyűparancsokat** közvetlenül az egeredről!"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3981,6 +4299,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mac Mouse Fix te permite **hacer cualquier cosa que puedas hacer con un atajo de teclado** ¡directamente desde tu ratón! Por ejemplo, puedes copiar y pegar, cambiar el volumen del audio, abrir una pestaña nueva en Safari y mucho más."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Mac Mouse Fix segítségével **bármit elvégezhetsz az egérrel, amit billentyűparancsokkal is meg tudnál tenni**. Például másolhatsz és beilleszthetsz, szabályozhatod a hangerőt, új lapot nyithatsz a Safariban, és még számos más műveletet is végrehajthatsz."
           }
         },
         "it" : {
@@ -4054,6 +4378,12 @@
             "value" : "Gran Software.\nGran {accent2}."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kiváló alkalmazás.\nKiváló {accent2}."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4123,6 +4453,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Precio"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "áron"
           }
         },
         "it" : {
@@ -4202,6 +4538,12 @@
             "value" : "Me esfuerzo por hacer de Mac Mouse Fix un software que te haga **sentir genial** al instalar. Quiero ofrecerlo lo más **barato** posible, para que sientas que estás obteniendo una gran oferta y para que todos puedan permitírselo. Y, en última instancia, ¡espero hacer de este pequeño rincón del mundo algo un poco más **impresionante** y agradable!"
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arra törekszem, hogy a Mac Mouse Fix olyan alkalmazás legyen, amelyet **jó érzéssel telepíthetsz és használhatsz**. Szeretném a lehető **legkedvezőbb áron** kínálni, hogy igazán jó vételnek érezd, és bárki számára megfizethető legyen. Végső soron pedig abban reménykedem, hogy ezzel a kis hozzájárulással egy kicsit **jobbá és kellemesebbé** tehetem a világot!"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4272,6 +4614,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gran **Software** ..."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kiváló **alkalmazás** ..."
           }
         },
         "it" : {
@@ -4351,6 +4699,12 @@
             "value" : "No intrusivo. Ligero. Bonito."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diszkrét. Könnyed. Gyönyörű."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4422,6 +4776,12 @@
             "value" : "Cada detalle de Mac Mouse Fix ha sido considerado y optimizado para darte la mejor experiencia posible mientras se siente como una **extensión natural de tu Mac**. He invertido incontables horas para asegurarme de que Mac Mouse Fix **no use más batería ni memoria de lo estrictamente necesario**. El objetivo es que ni siquiera notes Mac Mouse Fix en tu ordenador - excepto, por supuesto, cuando uses tu ratón."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Mac Mouse Fix minden apró részletét gondosan átgondoltam és optimalizáltam, hogy a lehető legjobb felhasználói élményt nyújtsa, miközben **a Maced természetes kiegészítőjének érződik**. Számtalan órát fordítottam arra, hogy a Mac Mouse Fix **a lehető legkevesebb akkumulátort és memóriát használja**. A célom az, hogy szinte észre se vedd, hogy fut a számítógépeden – kivéve persze, amikor az egeredet használod."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4491,6 +4851,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Código abierto"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nyílt forráskódú"
           }
         },
         "it" : {
@@ -4570,6 +4936,12 @@
             "value" : "El código fuente de Mac Mouse Fix está disponible en GitHub, para que todo el mundo pueda ver exactamente cómo funciona. Esto ayuda al desarrollo, y significa que puedes estar seguro de que Mac Mouse Fix es **seguro** y **confiable**, que protege tu **privacidad**, y que no hace nada cuando se ejecuta en segundo plano - excepto llevar la experiencia de tu ratón al siguiente nivel."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Mac Mouse Fix forráskódja elérhető a GitHubon, így bárki pontosan megnézheti, hogyan működik az alkalmazás. Ez nemcsak a fejlesztést segíti, hanem azt is lehetővé teszi, hogy meggyőződj róla: a Mac Mouse Fix **biztonságos** és **megbízható**, tiszteletben tartja a **magánszférádat**, és a háttérben futva sem végez semmilyen más tevékenységet – azon kívül, hogy új szintre emeli az egér használatának élményét!"
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4639,6 +5011,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "... Gran **Precio**"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "... Kiváló **ár**"
           }
         },
         "it" : {
@@ -4718,6 +5096,12 @@
             "value" : "Nota sobre el precio: El precio de **{price}** no incluye impuestos locales, que podrían tener que pagarse en tu región. Para ver tu precio total, visita la [página de pago](https://www.google.com/search?q=%7BurlCheckoutPage%7D). Si pagas en Gumroad.com a través de PayPal en una moneda distinta al Euro, PayPal cobrará una tarifa adicional del 4.5% por conversión de divisas.\n\nMe gustaría incluir estas tarifas en el precio para hacer la experiencia de compra más simple y clara. Pero esto no es posible actualmente debido a limitaciones con la plataforma de ventas Gumroad.com. Espero que el precio siga pareciendo muy justo y barato."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**Megjegyzés az árral kapcsolatban:** A **{price}** ár nem tartalmazza a helyi adókat, amelyeket a lakóhelyed szerinti országban esetleg még meg kell fizetned. A teljes fizetendő összeg megtekintéséhez látogass el a [fizetési oldalra]({urlCheckoutPage}).\n\nHa a Gumroad.com oldalon PayPalon keresztül, eurótól eltérő pénznemben fizetsz, a PayPal további 4,5%-os devizaátváltási díjat számít fel.\n\nSzeretném ezeket a díjakat is beépíteni az árba, hogy a vásárlás egyszerűbb és átláthatóbb legyen. A Gumroad.com értékesítési platform korlátai miatt azonban erre jelenleg nincs lehetőség. Remélem, így is méltányosnak és kedvezőnek találod az árat."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4787,6 +5171,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gratuito durante **{trialDays} Días**"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{trialDays} napig** ingyenes"
           }
         },
         "it" : {
@@ -4866,6 +5256,12 @@
             "value" : "Mac Mouse Fix es gratuito durante {trialDays} días. Tus **días gratuitos solo se agotan cuando realmente usas la aplicación**. De esa manera, puedes sacar el máximo partido a tus días gratuitos, sin ningún estrés."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Mac Mouse Fix {trialDays} napig ingyenesen használható. **Az ingyenes napjaid csak akkor fogynak, amikor ténylegesen használod az alkalmazást.** Így a lehető legtöbbet hozhatod ki az ingyenes próbaidőszakból, mindenféle stressz nélkül."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4935,6 +5331,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "**{price}** para poseerlo"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{price}**-ért a tiéd lehet"
           }
         },
         "it" : {
@@ -5014,6 +5416,12 @@
             "value" : "Mac Mouse Fix cuesta {price} ([+ impuestos]({urlTaxes})) para poseerlo, y eso es todo. No hay suscripciones ni pagos adicionales. Me aseguré de que la experiencia de pago sea lo más **agradable** y **rápida** posible, ¡e incluso puedes pagar con **Apple Pay**!\n\nPara comprar la aplicación, haz clic en el botón de la aplicación o haz clic [aquí]({urlBuyApp})."
           }
         },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Mac Mouse Fix egyszeri **{price}** ([+ adók]({urlTaxes})) megfizetésével a tiéd lehet – és ennyi az egész! Nincsenek előfizetések vagy további költségek. Arra törekedtem, hogy a fizetés **minél egyszerűbb és gyorsabb** legyen, ráadásul akár **Apple Payjel** is fizethetsz!\n\nAz alkalmazás megvásárlásához kattints a programban található gombra, vagy [ide kattintva]({urlBuyApp}) is megteheted."
+          }
+        },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5083,6 +5491,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mejor valor que las **Alternativas**"
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kedvezőbb ár, mint a **versenytársaknál**"
           }
         },
         "it" : {
@@ -5155,6 +5569,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mac Mouse Fix hace que tu ratón de $10 sea mejor que un ratón Logitech MX Master o un Trackpad de Apple. (Estos son considerados algunos de los mejores dispositivos de entrada para Mac).\n\nY sin embargo, Mac Mouse Fix es **[{priceFactorMXMaster}x]({urlMXMaster})** más barato que un MX Master y **[{priceFactorTrackpad}x]({uelTrackPad})** más barato que un Trackpad."
+          }
+        },
+        "hu" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A Mac Mouse Fix segítségével egy 10 dolláros egér is jobb lehet, mint egy Logitech MX Master vagy egy Apple trackpad. (Ezeket a Mac számítógépekhez kapható legjobb beviteli eszközök között tartják számon.)\n\nA Mac Mouse Fix ráadásul **[{priceFactorMXMaster}x]({urlMXMaster}) olcsóbb**, mint az MX Master, és **[{priceFactorTrackpad}x]({urlTrackpad}) olcsóbb**, mint az Apple trackpad!"
           }
         },
         "it" : {
