@@ -86,7 +86,20 @@
 </template>
 
 <script setup lang="ts">
-  
+
+  const { $coolI18n } = useNuxtApp()
+
+  // Hardcode RTL locale list
+  //  Claude says: Intl.Locale.getTextInfo() (Browser API) could tell us this, but Firefox doesn't support it [Dec 2026]
+  const rtlLocales = ['ar', 'he', 'fa', 'ur', 'ps', 'sd', 'ug', 'yi', 'dv', 'ckb']
+
+  useHead({
+    htmlAttrs: {
+      lang: $coolI18n.currentLocale,
+      dir:  computed(() => rtlLocales.includes($coolI18n.currentLocale.value.split('-')[0]) ? 'rtl' : 'ltr'),
+    }
+  })
+
 </script>
 
 <style lang="postcss" scoped>

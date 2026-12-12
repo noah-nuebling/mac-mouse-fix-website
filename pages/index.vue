@@ -484,7 +484,7 @@ Website Polish Problems [Mar 2025]
             </span>
           </template>
 
-          <div class="w-fit relative left-[50%] translate-x-[-50%] fadeeet-trigger">
+          <div class="w-fit relative left-[50%] translate-x-[-50%] rtl:left-auto rtl:right-[50%] rtl:translate-x-[50%] fadeeet-trigger">
             <div class="absolute inset-0 -z-10 pointer-events-none">
               <NuxtImg :src="colorSplashImagePath" alt="" class="f-w-[130rem] f-h-[70rem] absolute left-[25%] top-[40%] translate-x-[-50%] translate-y-[-50%] opacity-[0.6] filter hue-rotate-[60deg]"/>
             </div>
@@ -563,7 +563,7 @@ Website Polish Problems [Mar 2025]
             </span>
           </template>
 
-          <div class="w-fit relative left-[50%] translate-x-[-50%]">
+          <div class="w-fit relative left-[50%] translate-x-[-50%] rtl:left-auto rtl:right-[50%] rtl:translate-x-[50%]">
             <div class="absolute inset-0 -z-10 pointer-events-none">
               <NuxtImg :src="colorSplashImagePath" alt="" class="f-w-[130rem] f-h-[70rem] scale-[1] absolute left-[66%] top-[66%] translate-x-[-50%] translate-y-[-50%] opacity-[0.6] filter hue-rotate-[60deg]"/>
             </div>
@@ -675,7 +675,7 @@ Website Polish Problems [Mar 2025]
 
         <CardContainer class="gradient-red var-[accent-rotate=170deg] ch-[.card-title_strong]:brightness-[1.0] strong:brightness-[0.95]">
           <div class="relative">
-            <div class="relative max-w-[70rem] left-[50%] translate-x-[-50%]">
+            <div class="relative max-w-[70rem] left-[50%] translate-x-[-50%] rtl:left-auto rtl:right-[50%] rtl:translate-x-[50%]">
               <div class="absolute inset-0 -z-10 pointer-events-none">
                   <NuxtImg :src="colorSplashImagePath" alt="" class="f-w-[100rem] f-h-[80rem] absolute left-[75%] top-[25%] translate-x-[-50%] translate-y-[-50%] opacity-[0.9] filter hue-rotate-[120deg]"/>
                   <NuxtImg :src="colorSplashImagePath" alt="" class="f-w-[100rem] f-h-[80rem] absolute left-[25%] top-[75%] translate-x-[-50%] translate-y-[-50%] opacity-[0.9] filter hue-rotate-[120deg]"/>
@@ -791,7 +791,7 @@ Website Polish Problems [Mar 2025]
             </span>
           </template>
 
-          <div class="flex justify-center w-fit relative left-[50%] translate-x-[-50%] fadeeet-trigger">
+          <div class="flex justify-center w-fit relative left-[50%] translate-x-[-50%] rtl:left-auto rtl:right-[50%] rtl:translate-x-[50%] fadeeet-trigger">
             <div class="absolute inset-0 -z-10 pointer-events-none">
               <NuxtImg :src="colorSplashImagePath" alt="" class="f-h-[50rem] f-w-[100rem] absolute left-[33%] top-[33%] translate-x-[-50%] translate-y-[-50%] opacity-[0.8] filter invert hue-rotate-[125deg]"/>
             </div>
@@ -867,7 +867,7 @@ Website Polish Problems [Mar 2025]
             </span> <!-- /* The price.disclaimer id lets us link to the disclaimer using macmousefix.com/#<disclaimerId> -->
           </template>
 
-          <div class="flex justify-center w-fit relative left-[50%] translate-x-[-50%]">
+          <div class="flex justify-center w-fit relative left-[50%] translate-x-[-50%] rtl:left-auto rtl:right-[50%] rtl:translate-x-[50%]">
             <div class="absolute inset-0 -z-10 pointer-events-none">
                 <NuxtImg :src="colorSplashImagePath" alt="" class="f-w-[150rem] f-h-[75rem] absolute left-[75%] top-[66%] translate-x-[-50%] translate-y-[-50%] opacity-[0.8] filter invert hue-rotate-[125deg]"/>
             </div>
@@ -1469,6 +1469,8 @@ onMounted(() => {
         // Note: [Mar 2025] Right-to-Left languages
         //  We should probably turn this into a move*Left* animation for rtl languages.
         //  Implementation thoughts: We could spot rtl languages using Babel in our python script and export that into Localizable.js. Or use a dynamic technique like `window.getComputedStyle(document.body).direction === 'rtl'` (might be more robust in case some strings of the rtl language fall back to English – a ltr language.)
+        //  Update: [Dec 2026] (by Opus 5.5) Done – we now use the dynamic technique (`isRTL` below). (The `dir` attribute is set in default.vue)
+        const isRTL = window.getComputedStyle(element).direction === 'rtl'
 
         // Animation duration
         const anDur = 1.2;
@@ -1500,7 +1502,7 @@ onMounted(() => {
             toggleActions: 'restart none none reverse',
             markers: false,
         }});
-        tlMoveUp.fromTo(element, { translateX: '-18rem' }, { translateX: '0rem', duration: anDur, ease: criticalSpring(6.0) }, 0);
+        tlMoveUp.fromTo(element, { translateX: isRTL ? '18rem' : '-18rem' }, { translateX: '0rem', duration: anDur, ease: criticalSpring(6.0) }, 0);
         fadeTimelines.push(tlMoveUp);
 
       } 

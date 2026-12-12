@@ -27,7 +27,7 @@
 
     <!-- Quote -->
     <div ref="quoteElement" class="flex flex-row items-start justify-center h-fit mx-[3em] my-[5.5em]">
-      <p v-if="quote" class="font-[700] text-[3.85em] absolute top-[0rem] left-[1rem] text-white/[0.375] ">&#8220</p>
+      <p v-if="quote" class="font-[700] text-[3.85em] absolute top-[0rem] start-[1rem] rtl:-scale-x-100 text-white/[0.375] ">&#8220</p>
       <blockquote :class="['whitespace-pre-wrapxxx max-w-[24em] text-center text-[1.6em] font-[400]', !doGlow ? 'text-white/[0.90]' : 'text-glow-2 text-white/[0.90]']" v-html="quote ? uiStrings?.quote : text!"/>
     </div>
     <!-- Quote Source -->

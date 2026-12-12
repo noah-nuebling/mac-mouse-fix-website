@@ -9,7 +9,7 @@
   <header ref="root" :class="['fixed select-none left-0 right-0 header-shadow backdrop-blur-[20px] backdrop-saturate-[1.8] z-50 transition-[transform,color,background-color,border-color,text-decoration-color,fill,stroke] duration-[0.5s] !max-w-full ch-[a]:no-underline', global.navbarHasDarkAppearance ? 'bg-neutral-950/80 text-white/[0.85]' : 'bg-neutral-50/80 text-black/[0.85]']"
     v-on-click-outside="{ onEvent: () => isExpanded = false, condition: isExpanded, blockEvents: true }"
   >
-    <nav :class="['py-[0.4rem] px-[2rem] text-[1rem] font-[400] flex justify-between items-center relative left-[50%] translate-x-[-50%]', $attrs.class]">
+    <nav :class="['py-[0.4rem] px-[2rem] text-[1rem] font-[400] flex justify-between items-center relative left-[50%] translate-x-[-50%] rtl:left-auto rtl:right-[50%] rtl:translate-x-[50%]', $attrs.class]">
       
       <!-- Left-aligned -->
       <div class="flex flex-row items-center">
@@ -34,7 +34,7 @@
           <!-- <img :src="externalLinkImagePath" alt="" :class="['inline h-[0.9em] ml-[0.1em] mr-[0.1em] translate-y-[0.08em] align-baseline opacity-[0.8] transition-[filter] duration-[0.5s]', global.navbarHasDarkAppearance ? 'invert' : '']"> -->
         </a>
 
-        <DownloadButton class="my-[0rem] bg-blue-500 rounded-full text-white ml-[0.3rem] px-[0.85em] py-[0.3em] text-[1.0rem] sm:translate-y-[0.15em] translate-y-[-0.05em]"/>
+        <DownloadButton class="my-[0rem] bg-blue-500 rounded-full text-white ms-[0.3rem] px-[0.85em] py-[0.3em] text-[1.0rem] sm:translate-y-[0.15em] translate-y-[-0.05em]"/>
     </div>
     
   </nav>
