@@ -5,6 +5,12 @@
       "comment" : "Label for the big 'Download' button that is displayed at the top of the page.",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تنزيل"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",

@@ -5,6 +5,12 @@
       "comment" : "\"{localizationProgress}\" will be replaced by a string like \"84%\".\n\"{currentLocale}\" will be replaced by a language name like \"🇩🇪 Deutsch\".",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تمت ترجمة {localizationProgress} من هذه الصفحة إلى {currentLocale}\nللمساعدة في الترجمة، انقر [هنا]({url})!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -95,6 +101,12 @@
       "comment" : "If this text appears wider than the big 'Mac Mouse Fix' text right above, it will get clipped at certain window sizes. I think you can only figure this out while actually looking at the live website... So you should perhaps come back to this after your initial translations have been added to the live website... Or just leave it. I should make the layout code work with any text length. [Dec 2025]",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اجعل ماوسك الذي ثمنه 10 دولارات أفضل من لوحة تعقب Apple!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -184,6 +196,12 @@
     "3: intro.big-tagline" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اجعل ماوسك الذي ثمنه 10 دولارات أفضل من لوحة تعقب Apple!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",

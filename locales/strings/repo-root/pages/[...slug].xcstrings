@@ -5,6 +5,12 @@
       "comment" : "Label for a button that takes you from the 'page not found' page back to the front page.",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الصفحة الرئيسية"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94,6 +100,12 @@
     "2: 404.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعذّر العثور على الصفحة التي تبحث عنها."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",

@@ -5,6 +5,12 @@
       "comment" : "{dev} is replaced with the trackpad.intro.title.device1 or trackpad.intro.title.device2 strings.\nThere will be a cool animation where the device1 string is replaced with the device2 string.\n\nCaution:\n\nMake sure the sentence is grammatically correct no matter if device1 or device2 is inserted for {dev}.\n\nThat means, if your language has gendered articles (like German \"einem/einer\"), include those articles in device1/device2. \nGerman example:\nMain string: \"Macs sind am besten mit {dev}.\"\ndevice1: \"einem **Trackpad**\"\ndevice2: \"einer **Maus**\"\n\nIf there are no such grammar rules, device1/device2 can just be the device terms.\nEnglish example:\nMain string: \"Macs Are Best With a {dev}.\"\ndevice1: \"**Trackpad**\"\ndevice2: \"**Mouse**\"\n\nGeneral Translation Tip:\nIf you sort the strings by their key, they will appear in the same order as they do on the website (macmousefix.com).\nSo you can easily use the website as a reference while translating.\n(You might be translating a development version with some differences to the live website.)",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أجهزة Mac في أفضل حالاتها\nمع {dev}."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94,6 +100,12 @@
     "02: trackpad.intro.title.device1" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**لوحة تعقب**"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -183,6 +195,12 @@
     "03: trackpad.intro.title.device2" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**ماوس**"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -273,6 +291,12 @@
       "comment" : "Background:\nText wrapped in **asterisks** will get a cool color highlight on the page! \nWe use quite a lot of **asterisks** to make the page more colorful and visually interesting, but also to make the text easier to understand when the reader is just skimming through.",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هذا صحيح! يجلب Mac Mouse Fix جميع ميزات لوحة تعقب Apple - وأكثر - إلى ماوسك **الدقيق** و**المريح** من جهة خارجية. وتبدو جميع التفاعلات **سلسة** و**طبيعية** تمامًا كما هي على لوحة التعقب."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -356,6 +380,12 @@
     "05: trackpad.gestures.header" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**إيماءات لوحة التعقب** التي يجلبها Mac Mouse Fix إلى ماوسك"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -433,6 +463,12 @@
     "06: trackpad.gestures.disclaimer" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملاحظة: يمكن لـ Mac Mouse Fix أن يجلب هذه الميزات من لوحة التعقب إلى ماوسك الخارجي على النحو الموضح هنا فقط إذا كان ماوسك يحتوي على 5 أزرار على الأقل. وهذه الأزرار الخمسة هي عادةً النقر الأيسر والنقر الأيمن والنقر على عجلة التمرير وزرّان جانبيان. وإذا كان ماوسك يحتوي على أقل من 5 أزرار، فسيظل Mac Mouse Fix يوفر وظائف غنية وتجربة رائعة، لكن بعض الميزات ستكون أصعب في الوصول مقارنةً بالماوس ذي 5 أزرار. وفي بعض أنواع الماوس المصممة للعمل مع برامج تشغيل خاصة مثل Logitech Options، لا يستطيع Mac Mouse Fix حاليًا التعرف على جميع الأزرار. ولا يدعم Mac Mouse Fix حاليًا Apple Magic Mouse."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -510,6 +546,12 @@
     "07: trackpad.gestures.lookup.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بحث وQuick Look"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -594,6 +636,12 @@
       "comment" : "Tip: For Apple-specific terms like 'Quick Look' or phrases like 'tapping with 3 fingers', you can usually find official translations on Apple's support pages, marketing sites or inside System Settings.",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**انقر الزر 4** في ماوسك للبحث عن كلمة في القاموس، أو معاينة المواقع في Safari أو الملفات في Finder، وغير ذلك.\n\nيعمل تمامًا مثل النقر بـ 3 أصابع أو النقر بقوة على لوحة تعقب Apple."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -671,6 +719,12 @@
     "09: trackpad.gestures.mission-control.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mission Control"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -754,6 +808,12 @@
     "10: trackpad.gestures.mission-control.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط مع الاستمرار على **الزر 4** في ماوسك، ثم **اسحب** الماوس **للأعلى** لرؤية نظرة عامة على نوافذك وتطبيقاتك وأسطح المكتب المفتوحة.\n\nيعمل تمامًا مثل السحب للأعلى بأربعة أصابع على لوحة تعقب Apple."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -831,6 +891,12 @@
     "11: trackpad.gestures.spaces.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التنقل بين أسطح المكتب"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -914,6 +980,12 @@
     "12: trackpad.gestures.spaces.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط مع الاستمرار على **الزر 4** في ماوسك، ثم **اسحب** الماوس **لليسار** أو **لليمين** للانتقال إلى سطح مكتب آخر أو تطبيق بملء الشاشة.\n\nيعمل تمامًا مثل السحب لليسار أو لليمين بأربعة أصابع على لوحة تعقب Apple."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -991,6 +1063,12 @@
     "13: trackpad.gestures.app-expose.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Exposé"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1074,6 +1152,12 @@
     "14: trackpad.gestures.app-expose.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط مع الاستمرار على **الزر 4** في ماوسك، ثم **اسحب** الماوس **للأسفل** لرؤية جميع نوافذ التطبيق الذي تستخدمه.\n\nيعمل تمامًا مثل السحب للأسفل بأربعة أصابع على لوحة تعقب Apple."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1151,6 +1235,12 @@
     "15: trackpad.gestures.show-desktop.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إظهار سطح المكتب"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1234,6 +1324,12 @@
     "16: trackpad.gestures.show-desktop.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط مع الاستمرار على **الزر 4** في ماوسك، ثم **مرّر للأعلى** لإظهار سطح المكتب.\n\nيعمل تمامًا مثل فتح الإبهام وثلاثة أصابع بعضها عن بعض على لوحة تعقب Apple."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1311,6 +1407,12 @@
     "17: trackpad.gestures.launchpad.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Launchpad"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1394,6 +1496,12 @@
     "18: trackpad.gestures.launchpad.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط مع الاستمرار على **الزر 4** في ماوسك، ثم **مرّر للأسفل** لعرض Launchpad.\n\nيعمل تمامًا مثل ضم الإبهام وثلاثة أصابع معًا على لوحة تعقب Apple."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1471,6 +1579,12 @@
     "19: trackpad.gestures.zoom.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تكبير أو تصغير"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1554,6 +1668,12 @@
     "20: trackpad.gestures.zoom.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط مع الاستمرار على **الزر 5** في ماوسك، ثم **مرّر للأعلى** أو **للأسفل** للتكبير أو التصغير في تطبيقات مثل Safari وPreview.\n\nيعمل تمامًا مثل الضم بإصبعين على لوحة تعقب Apple."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1631,6 +1751,12 @@
     "21: trackpad.gestures.pages.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الرجوع والتقدّم"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1714,6 +1840,12 @@
     "22: trackpad.gestures.pages.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط مع الاستمرار على **الزر 5** في ماوسك، ثم **اسحب** الماوس **لليسار** أو **لليمين** لعرض الصفحة السابقة أو التالية في تطبيقات مثل Safari.\n\nيعمل تمامًا مثل السحب لليسار أو لليمين بإصبعين على لوحة تعقب Apple."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1791,6 +1923,12 @@
     "23: trackpad.gestures.mail-actions.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "احذف رسائل البريد بسرعة وغير ذلك"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1874,6 +2012,12 @@
     "24: trackpad.gestures.mail-actions.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط مع الاستمرار على **الزر 5** في ماوسك، ثم **اسحب** الماوس **لليسار** أو **لليمين** لحذف الرسائل في Mail، أو الرد سريعًا على رسالة iMessage، وغير ذلك.\n\nأي إيماءة يمكنك تنفيذها داخل تطبيق بالسحب على لوحة تعقب Apple تعمل بالكفاءة نفسها باستخدام Mac Mouse Fix."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1951,6 +2095,12 @@
     "25: trackpad.gestures.free-scroll.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تمرير دقيق بزاوية 360°"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2034,6 +2184,12 @@
     "26: trackpad.gestures.free-scroll.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط مع الاستمرار على **الزر 5** في ماوسك، ثم **اسحب** الماوس في **أي اتجاه** للتمرير بدقة بحرية 360° وبتأثير القصور الذاتي البديهي. وهكذا يمكنك التنقل في اللوحة بسهولة في تطبيقات احترافية مثل Excel أو Affinity Photo.\n\nوهو سهل ودقيق تمامًا مثل التمرير على لوحة تعقب Apple."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2111,6 +2267,12 @@
     "27: trackpad.gestures.smart-zoom.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تكبير ذكي"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2194,6 +2356,12 @@
     "28: trackpad.gestures.smart-zoom.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**انقر الزر 5** في ماوسك للتكبير والعودة إلى الحجم الأصلي في صفحة ويب أو ملف PDF.\n\nيعمل تمامًا مثل النقر مرتين بإصبعين على لوحة تعقب Apple."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2272,6 +2440,12 @@
       "comment" : "{accent} is replaced with the scroll.intro.title.accent string",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "{accent}.\nسلس كالزبدة."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2355,6 +2529,12 @@
     "30: scroll.intro.title.accent" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التمرير"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2438,6 +2618,12 @@
     "31: scroll.intro.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قد يبدو التمرير بماوس من جهة خارجية على نظام macOS **متقطعًا** و**يصعب التحكم فيه**. حسنًا، لم يعد الأمر كذلك! جرّب خوارزمية تمرير **متطورة** تعتمد على **الزخم**، تجعل التنقل في جهازك **سهلًا** و**طبيعيًا**."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2516,6 +2702,12 @@
       "comment" : "This forms sort of a sentence with the next header (scroll.more.header)\n\nYou can see this in context at macmousefix.com/#scroll",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اختر **سلاسة التمرير** ..."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2599,6 +2791,12 @@
     "33: scroll.smoothness.high.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "السلاسة: **عالية**"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2682,6 +2880,12 @@
     "34: scroll.smoothness.high.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مع *السلاسة: عالية*، يبدو التمرير **سلسًا بشكل لا يصدق** - **تمامًا مثل لوحة التعقب**. وتمنح التفاصيل مثل الارتداد الخفيف في نهاية الصفحة إحساسًا حيويًا وممتعًا. ومع ذلك يظل التمرير شديد الاستجابة وسهل التحكم. ومع هذا الخيار، يمكنك أيضًا التمرير لمسافات كبيرة بسهولة بالغة."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2759,6 +2963,12 @@
     "35: scroll.smoothness.regular.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "السلاسة: **عادية**"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2842,6 +3052,12 @@
     "36: scroll.smoothness.regular.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اختر *السلاسة: عادية* للحصول على تمرير **شديد الاستجابة** و**يبدو كأنك تدفع الصفحة بإصبعك مباشرةً**. وتمنح الرسوم المتحركة القصيرة المعتمدة على الزخم إحساسًا راقيًا.\n\nيشبه هذا الخيار التمرير في Chrome أو تطبيقات Windows الحديثة."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2919,6 +3135,12 @@
     "37: scroll.smoothness.off.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "السلاسة: **إيقاف**"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3002,6 +3224,12 @@
     "38: scroll.smoothness.off.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مع *السلاسة: إيقاف*، يعمل التمرير كما هو معتاد في نظام macOS - **دون أي حركة** أو تنعيم. لكن مع فرق رئيسي واحد: **تمرير عجلة التمرير درجة واحدة يمرّر عددًا ثابتًا من *الأسطر***، بدلًا من بضعة بكسلات فقط، مما يجعل التنقل أكثر اتساقًا وراحة.\n\nوهكذا يعمل التمرير أيضًا في معظم التطبيقات على Windows وLinux، وكذلك في إصدارات macOS الأقدم."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3079,6 +3307,12 @@
     "39: scroll.more.header" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "... و**المزيد**"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3162,6 +3396,12 @@
     "40: scroll.more.reverse.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اتجاه التمرير"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3245,6 +3485,12 @@
     "41: scroll.more.reverse.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتيح لك Mac Mouse Fix **تغيير اتجاه التمرير** في ماوسك - بشكل مستقل عن لوحة التعقب أو Magic Mouse."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3322,6 +3568,12 @@
     "42: scroll.more.modifiers.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مفاتيح التعديل"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3405,6 +3657,12 @@
     "43: scroll.more.modifiers.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اضغط مع الاستمرار على مفتاح تعديل أثناء التمرير لـ **التمرير بدقة** أو **التكبير والتصغير** وغير ذلك."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3482,6 +3740,12 @@
     "44: scroll.more.configurable.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بسيط وقوي في آن واحد"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3565,6 +3829,12 @@
     "45: scroll.more.configurable.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يمكنك ضبط التمرير في Mac Mouse Fix بطرق متعددة ومختلفة ببضع نقرات فقط. **جميع الخيارات التي تختارها ستبدو رائعة دون عناء في الضبط**. ويمكن أيضًا إيقاف كل تحسين للتمرير يوفره Mac Mouse Fix إذا كنت تفضل طريقة عمل الأشياء الأصلية في نظام macOS."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3642,6 +3912,12 @@
     "46: customization.intro.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "{accent2}\n{accent}بديهي بشكل مذهل."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3725,6 +4001,12 @@
     "47: customization.intro.title.accent" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "و"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3808,6 +4090,12 @@
     "48: customization.intro.title.accent2" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مرن"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3891,6 +4179,12 @@
     "49: customization.intro.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتيح لك Mac Mouse Fix **فعل أي شيء تقريبًا** يخطر ببالك - مباشرةً من ماوسك! ومع ذلك فهو **سهل الاستخدام بشكل لافت**."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3968,6 +4262,12 @@
     "50: customization.action-table.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**أضِف إجراءات** إلى ماوسك"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4046,6 +4346,12 @@
       "comment" : "Don't forget the linebreaks between the list-items, and inside the second list-item. \nThat lets the website understand this is a list, and display it in a nice way. \n\n(Linebreaks can usually be entered with Option-Return, Shift-Return or just Return, depending on what program you're using.)",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لإضافة إجراء إلى ماوسك:\n\n1. **حرّك** مؤشر الماوس داخل الحقل '+'. (موضح أدناه)\n2. **انقر** زر الماوس الذي تريد تعيين إجراء له.\nيمكنك أيضًا النقر مرتين، أو النقر والسحب، وغير ذلك الكثير!\n3. **اختر** إجراءً، مثل التكبير الذكي.\n\nوهذا كل شيء!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4123,6 +4429,12 @@
     "52: customization.keyboard-shortcuts.expand-button" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اطّلع على طريقة الإعداد"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4206,6 +4518,12 @@
     "53: customization.keyboard-shortcuts.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "استخدم **اختصارات لوحة المفاتيح** من ماوسك"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4283,6 +4601,12 @@
     "54: customization.keyboard-shortcuts.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يتيح لك Mac Mouse Fix **فعل أي شيء يمكنك فعله باختصار لوحة المفاتيح** مباشرةً من ماوسك. فمثلًا يمكنك النسخ واللصق، وتغيير مستوى الصوت، وفتح علامة تبويب جديدة في Safari، وغير ذلك الكثير."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4360,6 +4684,12 @@
     "55: benefits.intro.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "برنامج رائع.\n{accent2} رائع."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4437,6 +4767,12 @@
     "56: benefits.intro.title.accent2" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "سعر"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4520,6 +4856,12 @@
     "57: benefits.intro.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أسعى إلى أن يكون Mac Mouse Fix برنامجًا **تشعر بالرضا** عن تثبيته. وأريد تقديمه **بأقل سعر ممكن**، لتشعر بأنك تحصل على صفقة رائعة ولكي يتمكن الجميع من تحمّل تكلفته. وفي النهاية آمل أن أجعل هذه الزاوية الصغيرة من العالم أكثر **روعة** ولطفًا قليلًا!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4598,6 +4940,12 @@
       "comment" : "This forms sort of a sentence with the next header (benefits.pricing.header)\n\nYou can see this in context at macmousefix.com/#price",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**برنامج** رائع ..."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4681,6 +5029,12 @@
     "59: benefits.software.unobtrusive-lightweight.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "غير مزعج. خفيف. جميل."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4758,6 +5112,12 @@
     "60: benefits.software.unobtrusive-lightweight.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تمت دراسة كل تفصيلة في Mac Mouse Fix وتحسينها لتمنحك أفضل تجربة ممكنة مع الشعور بأنه **امتداد طبيعي لجهاز Mac الخاص بك**. وقد استثمرت ساعات لا تُحصى لضمان أن Mac Mouse Fix **لا يستهلك من البطارية والذاكرة أكثر مما هو ضروري تمامًا**. والهدف ألا تلاحظ وجود Mac Mouse Fix على جهازك أصلًا - إلا عند استخدام الماوس بالطبع."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4835,6 +5195,12 @@
     "61: benefits.software.open-source.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مفتوح المصدر"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4918,6 +5284,12 @@
     "62: benefits.software.open-source.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "الشيفرة المصدرية لـ Mac Mouse Fix متاحة على GitHub، ليرى الجميع كيف يعمل بالضبط. ويساعد ذلك في التطوير، كما يعني أنه يمكنك التأكد من أن Mac Mouse Fix **آمن** و**جدير بالثقة**، وأنه يحمي **خصوصيتك**، وأنه لا يفعل شيئًا أثناء عمله في الخلفية - سوى الارتقاء بتجربة الماوس لديك إلى المستوى التالي!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4995,6 +5367,12 @@
     "63: benefits.pricing.header" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "... **سعر** رائع"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5078,6 +5456,12 @@
     "64: benefits.pricing.disclaimer" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ملاحظة بشأن السعر: لا يشمل سعر **{price}** الضرائب المحلية التي قد يتعين دفعها في منطقتك. لمعرفة السعر الإجمالي، زر [صفحة الدفع]({urlCheckoutPage}). وإذا دفعت على Gumroad.com عبر PayPal بعملة غير اليورو، فسيحتسب PayPal رسوم تحويل عملة إضافية بنسبة 4.5%.\n\nأود تضمين هذه الرسوم في السعر - لتبسيط تجربة الشراء وتوضيحها. لكن ذلك غير ممكن حاليًا بسبب قيود في منصة المبيعات Gumroad.com. آمل أن يظل السعر عادلًا ورخيصًا في نظرك."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5155,6 +5539,12 @@
     "65: benefits.pricing.free-days.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مجاني لمدة **{trialDays} يومًا**"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5238,6 +5628,12 @@
     "66: benefits.pricing.free-days.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac Mouse Fix مجاني لمدة {trialDays} يومًا. و**لا تُحتسب أيامك المجانية إلا عند استخدام التطبيق فعليًا**. وبهذه الطريقة تستفيد من أيامك المجانية إلى أقصى حد - دون أي ضغط."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5315,6 +5711,12 @@
     "67: benefits.pricing.price.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{price}** للتملّك"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5398,6 +5800,12 @@
     "68: benefits.pricing.price.body" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يكلّف Mac Mouse Fix {price} ([+ الضرائب]({urlTaxes})) للتملّك - وهذا كل شيء. لا توجد اشتراكات ولا مدفوعات إضافية. حرصت على أن تكون تجربة الدفع **لطيفة** و**سريعة** قدر الإمكان، ويمكنك حتى الدفع عبر **Apple Pay**!\n\nلشراء التطبيق، انقر الزر في التطبيق، أو انقر [هنا]({urlBuyApp})."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5475,6 +5883,12 @@
     "69: benefits.pricing.alternatives.title" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قيمة أفضل من **البدائل**"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -5553,6 +5967,12 @@
       "comment" : "{priceFactorMXMaster} will get replaced by how many times more expensive the MX Master is compared to Mac Mouse Fix.\n\nThe 'x' right after stands for 'times'. E.g. '10x' means 'ten times'.\nIn other languages you'd use different symbols or words than 'x'.\nE.g. '10x' is written as '10倍' in Chinese and '10 φορές' in Greek.\n(Don't forget to add a space in languages like Greek, so it becomes '10 φορές' instead of '10φορές')",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يجعل Mac Mouse Fix ماوسك الذي ثمنه 10 دولارات أفضل من ماوس Logitech MX Master أو لوحة تعقب Apple. (وتُعدّ هذه من أفضل أجهزة الإدخال لأجهزة Mac.)\n\nومع ذلك، فإن Mac Mouse Fix أرخص بـ **[{priceFactorMXMaster} ضعفًا]({urlMXMaster})** من MX Master وبـ **[{priceFactorTrackpad} ضعفًا]({urlTrackpad})** من لوحة التعقب!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",

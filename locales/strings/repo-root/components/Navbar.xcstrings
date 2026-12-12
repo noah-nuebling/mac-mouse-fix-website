@@ -23,6 +23,12 @@
       "comment" : "This string is for a link in the 'navbar' that takes you to the front page of the website.\nBackground: The 'navbar' or 'navigation bar' is the section at the top of the website that stays in place when you scroll down and shows a bunch of useful links to the user.",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "نظرة عامة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -112,6 +118,12 @@
     "3: navbar.links.github" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "المزيد على GitHub"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",

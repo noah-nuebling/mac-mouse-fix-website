@@ -5,6 +5,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "من بين جميع التطبيقات التي تحاول إصلاح هذه المشكلة، هذا التطبيق هو الأفضل بلا شك!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -95,6 +101,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac Mouse Fix هو حرفيًا كل ما يمكن أن تتمناه في تجربة استخدام الماوس مع OSX."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -185,6 +197,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يعمل كالسحر وإعداده سهل!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -275,6 +293,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هذا أفضل برنامج للماوس على Mac."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -365,6 +389,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شكرًا لك على التطبيق الرائع Mac Mouse Fix. هو بالضبط ما كنت أحتاج إليه، بلا اشتراكات وبلا حشو زائد. شكرًا جزيلًا!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -455,6 +485,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac Mouse Fix ساحر. لقد أذهلني تمامًا مدى جودة تصميمه وسهولة استخدامه."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -545,6 +581,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا أتخيل استخدام جهاز Mac في مكتبي دون هذا البرنامج. إنه يعزز الإنتاجية فعلًا مع ماوس Evoluent العمودي الذي لا يوفّر برنامج تشغيل لنظام Mac كما يفعل لنظام Windows."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -635,6 +677,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ربما هو أفضل تطبيق على جهاز Mac الخاص بي"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -725,6 +773,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لا توجد أداة مماثلة أخرى تستطيع منافسته"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -815,6 +869,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تطبيق لا غنى عنه لكل مستخدم Mac يستخدم ماوس."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -905,6 +965,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لقد ضاعف هذا إنتاجيتي تقريبًا."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -995,6 +1061,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أحب هذا التطبيق كثيرًا، لا غنى عنه!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1085,6 +1157,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تطبيقك رائع ولا غنى عنه إطلاقًا في سير عملي."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1175,6 +1253,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac Mouse Fix هو الأفضل في فئته!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1265,6 +1349,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "التمرير العمودي رائع ببساطة"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1355,6 +1445,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "النقر والسحب للتبديل بين الشاشات يبدو أصليًا جدًا."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1445,6 +1541,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كنت أرغب منذ فترة في التخلص من Magic Mouse الخاص بي، وبفضل تطبيقك أستطيع فعل ذلك!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1535,6 +1637,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أوصي بـ Mac Mouse Fix، وبصراحة هو أرخص تطبيق وأبسطه وأفضله برمجةً رأيته حتى الآن."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1625,6 +1733,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شكرًا لك، لقد وفّرت عليّ شراء ماوس من Apple"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1715,6 +1829,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "واجهة المستخدم في الإصدار 2 رائعة وبديهية جدًا."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1805,6 +1925,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قضيت الأسبوع الماضي من دونه وتعطّل سير عملي بالكامل. شكرًا لك على تطبيق رائع كهذا."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1895,6 +2021,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أقدّر حقًا البساطة التي يقدمها."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1985,6 +2117,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "بعد أن انتقلت إلى الماوس، جرّبت برامج مثل SteerMouse التي حصلت على توصيات كثيرة وهي حتى مدفوعة، ووجدت أخيرًا أن هذا البرنامج يلبي احتياجاتي تمامًا، وكل ميزة فيه مفيدة جدًا، والأداء جيد جدًا!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2075,6 +2213,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تطبيق رائع، ويستحق بالتأكيد أن يُشارَك على نطاق واسع مع الآخرين 😁"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2165,6 +2309,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يجعل هذا التطبيق ماوسك الرخيص يعمل أفضل من إيماءات لوحة التعقب"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2255,6 +2405,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هذا أعظم برنامج في تاريخ Apple."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2345,6 +2501,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هذا برنامج رائع وقد حلّ جميع مشكلات الماوس لدي."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2435,6 +2597,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "هذا البرنامج مذهل!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2525,6 +2693,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شكرًا، التطبيق رائع جدًا"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2615,6 +2789,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تطبيق رائع للغاية!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2705,6 +2885,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "يعمل بشكل مثالي مع ماوسي"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2795,6 +2981,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "أداتك هي حرفيًا الطريقة الوحيدة التي أستطيع بها استخدام macOS (مع الماوس خصوصًا) دون أن أفقد أعصابي!"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2885,6 +3077,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "قطعة جميلة من البرمجيات الحرة. شكرًا لمساهمتك في قضية المصادر المفتوحة."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2975,6 +3173,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شكرًا لك على هذا، لا أفهم لماذا لم تجعل Apple هذا افتراضيًا، فاستخدام الإيماءات بالنقر الأوسط بديهي جدًا."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3065,6 +3269,12 @@
       "comment" : "The original language of this quote is Chinese - 我找了半天类似的应用，终于发现这个了，赞👍",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "كنت أبحث عن تطبيق مماثل منذ وقت طويل، وقد وجدت هذا أخيرًا، أُعجبت به 👍."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3155,6 +3365,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "لقد جعلتَ ماوس superlight الخاص بي أفضل من mx master."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3245,6 +3461,12 @@
       "comment" : " ",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "منتج مذهل! أحبه بشدة! أصبحت كرة التتبع Logitech الخاصة بي كأنها امتداد لي الآن."
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3334,6 +3556,12 @@
     "quotes.see-less" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض أقل"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3424,6 +3652,12 @@
       "comment" : "Label for a button that lets you see more quotes from Mac Mouse Fix users.",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "عرض المزيد"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3514,6 +3748,12 @@
       "comment" : "The \"quotes.source.[...]\" strings are displayed directly below the quotes themselves. \"{name}\" is replaced with the name of the author of the quote.",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** في رسالة تبرع على Gumroad"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3603,6 +3843,12 @@
     "quotes.source.email" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** في رسالة بريد إلكتروني"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3692,6 +3938,12 @@
     "quotes.source.gitHub" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** على GitHub"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3781,6 +4033,12 @@
     "quotes.source.lifehacker" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** في مقال على LifeHacker"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3870,6 +4128,12 @@
     "quotes.source.payPalDonation" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** في رسالة تبرع على PayPal"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -3959,6 +4223,12 @@
     "quotes.source.reddit" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** على Reddit"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4048,6 +4318,12 @@
     "quotes.source.stackExchange" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** على Stack Exchange"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4137,6 +4413,12 @@
     "quotes.source.youtubeComment" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**{name}** في تعليق على YouTube"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4226,6 +4508,12 @@
     "quotes.thankyou" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "**شكرًا** لكل من شاركني تقديره وملاحظاته على مر السنين! قراءة رسائلكم اللطيفة تحفّزني دائمًا **:)**"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4316,6 +4604,12 @@
       "comment" : "This is shown below translated quotes that were originally in English",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مترجم من الإنجليزية"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -4406,6 +4700,12 @@
       "comment" : "This is shown below translated quotes that were originally in Chinese",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "مترجم من الصينية"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",

@@ -5,6 +5,12 @@
       "comment" : "Cards describing specific features of MMF can be expanded to reveal a video-demo!\nThis is the label for the button that expands a card, and lets the user see the feature 'in action'.",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شاهده أثناء العمل"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
@@ -94,6 +100,12 @@
     "2: feature-card.unexpand-button" : {
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "إغلاق الفيديو"
+          }
+        },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
